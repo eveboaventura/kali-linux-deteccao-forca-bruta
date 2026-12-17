@@ -1,0 +1,4 @@
+ 15s | FTP  | A | C01 | quatro falhas na mesma conta
+ 20s | FTP  | A | C01 | revisar sucesso após falhas
+ 45s | DVWA | B | C02 | quatro falhas na mesma conta
+ 90s | SMB  | C | C06 | falhas em quatro contas
