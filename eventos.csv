@@ -1,0 +1,16 @@
+segundo,servico,origem,conta,resultado
+0,FTP,A,C01,falha
+5,FTP,A,C01,falha
+10,FTP,A,C01,falha
+15,FTP,A,C01,falha
+20,FTP,A,C01,sucesso
+30,DVWA,B,C02,falha
+35,DVWA,B,C02,falha
+40,DVWA,B,C02,falha
+45,DVWA,B,C02,falha
+50,DVWA,D,C07,falha
+52,DVWA,D,C07,sucesso
+60,SMB,C,C03,falha
+70,SMB,C,C04,falha
+80,SMB,C,C05,falha
+90,SMB,C,C06,falha
